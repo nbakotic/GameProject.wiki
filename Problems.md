@@ -17,7 +17,9 @@ The condition for jumping had to be changed to look for these variables rather t
 `private bool _canJump => _jumpBufferCounter > 0 && (_hangTimeCounter > 0f || _onWall);`
 
 ### Slide Move Collider
-
+The slide move requires changing the collision parameters. They have to be scaled down vertically, as well as moved down. With several raycast parameters and colliers, scaling each parameter separately is a time-consuming undertaking.
 ## Weapon System
 ### GameObject Multiplication
-### Player and Bullet Collision
+Since the approach used for creating the projectiles for the weapon system was spawning a GameObject with Rigodbody2D component, an issue that occurs is that the scene is quickly filled with many projectiles. This takes up unnecessary space in the scene, but also takes up memory. While this is not a problem during the testing phase, it can cause memory problems once the game grows in complexity.
+### Player and Projectile Collision
+Upon play-testing the weapon system, we noticed that when the player jumps on top of the projectile, they can no longer jump. This is because the player jump function checks for ground layer, and the projectiles make the player stand just enough above the ground for the colliders not to register it.
