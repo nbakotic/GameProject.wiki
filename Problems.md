@@ -23,3 +23,13 @@ The slide move requires changing the collision parameters. They have to be scale
 Since the approach used for creating the projectiles for the weapon system was spawning a GameObject with Rigodbody2D component, an issue that occurs is that the scene is quickly filled with many projectiles. This takes up unnecessary space in the scene, but also takes up memory. While this is not a problem during the testing phase, it can cause memory problems once the game grows in complexity.
 ### Player and Projectile Collision
 Upon play-testing the weapon system, we noticed that when the player jumps on top of the projectile, they can no longer jump. This is because the player jump function checks for ground layer, and the projectiles make the player stand just enough above the ground for the colliders not to register it.
+
+Both of these issues were fixed by making it so projectiles despawn when they collide with anything. A script was created which contains this function which is triggered by the engine whenever the projectile hits another collidable object. 
+```
+void OnCollisionEnter2D(Collision2D collision)
+{
+    Destroy(gameObject);
+}
+```
+
+Instead of making it hardcoded, an option was added to toggle this behavior in case we don't want them to despawn on impact. A good example would a grenade launcher, whose projectile could then bounce and its explosion would be triggered by a timer instead.
