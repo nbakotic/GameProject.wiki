@@ -1,5 +1,5 @@
 # Problems and Bugs
-This page is dedicated to documenting the most notable problems we encountered during development, how we solved, or why we decided not to solve them.
+This page is dedicated to documenting the most notable problems we encountered during development, how we solved them or why we decided not to solve them.
 
 ## Player Controller 
 Problems encountered during development and testing of the Player movement script.
