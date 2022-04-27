@@ -8,6 +8,7 @@ As we're just learning how to complete a project, rather than giving ourselves a
 * Saving System
 * Add "Kill Zone" (area outside of playable level, kill player if they fall off the map)
 ## Matej Anić
+* Enemies
 ## Natali Bakotić
 * Player Controller
 * Camera Movement 
