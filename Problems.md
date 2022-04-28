@@ -1,6 +1,11 @@
 # Problems and Bugs
 This page is dedicated to documenting the most notable problems we encountered during development, how we solved them or why we decided not to solve them.
 
+##Unity and Meta File Handling
+The .meta files in Unity are used to tell the engine how folder structures are organized, where certain files are located etc.
+These files are often a cause of conflicts if a contributor deletes or adds extra folders to their project. 
+**These changes should be brought up during the development so everyone on the project can make appropriate changes to avoid conflicts.**
+
 ## Player Controller 
 Problems encountered during development and testing of the Player movement script.
 ### Unresponsive Jump Controls
