@@ -30,7 +30,7 @@ This script is placed onto all room prefabs. It will destroy room objects when t
 ### SpawnRooms
 This script is attached to all 'Pose' game objects. It detects whether a room exists on the current position. If it does, it won't do anything, but if it doesn't, it will spawn a room in the current position. After that is done, the GameObject (Pose) will be destroyed to prevent infinite room spawning.
 
-### Level Generation
+### LevelGeneration
 This script is attached to the Level Generation object and it is used for spawning rooms into the level.
 To begin level generation, four of the 'Pose' game objects, the ones in the top row, have to be placed into the Starting Positions array that is a part of this script. Also, four room templates (look at 'Room' and 'XRoomTemplate' prefabs) will be placed into the Rooms Array. They have to be placed in the order they're written for 'Room' prefab because it determines their type.
 When the game starts, a random number from 0 to the number of starting positions will be generated. A room with left and right openings will be instantiated in the current position.
