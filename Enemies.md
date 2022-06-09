@@ -4,3 +4,5 @@ Guard is a simple enemy patrolling from one obstacle to another. It detects coll
 Bat is a simple enemy that always moves in direction of Player. It deals damage on impact. Bats are also fast. Players are expected to avoid them or destroy them as soon as they can.
 ## Turret
 Turret is immovable enemy. It can also damage Player on impact, but it's main purpose is shooting bullets at Player when Player is near enough. Turret bullets are shot from empty object under Turret's body. Bullets are launched in Player's direction.
+## Zombie
+This is a quick enemy that follows Player if in range.
