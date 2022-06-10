@@ -5,4 +5,4 @@ Bat is a simple enemy that always moves in direction of Player. It deals damage 
 ## Turret
 Turret is immovable enemy. It can also damage Player on impact, but it's main purpose is shooting bullets at Player when Player is near enough. Turret bullets are shot from empty object under Turret's body. Bullets are launched in Player's direction.
 ## Zombie
-This is a quick enemy that follows Player if in range.
+This is a quick enemy that follows Player if in range. Zombie can also jump over some objects to get to Player. It has two colliders to detect objects to jump over.
