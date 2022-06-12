@@ -7,4 +7,4 @@
 It is important to note that the duration of tasks is only assumed as we aren't sure how long they will actually take.
 
 # Design Patterns in Unity
-Some useful design patterns for unity project can be found [here](https://github.com/Habrador/Unity-Programming-Patterns).
+Some useful design patterns for Unity project can be found [here](https://github.com/Habrador/Unity-Programming-Patterns).
