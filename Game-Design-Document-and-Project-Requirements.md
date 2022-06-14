@@ -1,6 +1,6 @@
 # Game Design Document
 ## Game Identity / Mantra: 
-A simple 2D side-scroller with procedurally-generated dungeons. When the player gets to the end of a dungeon, a new one is generated. This is repeated until the player dies. The goal of the game is to go through as many dungeons as possible in a single life.
+A simple 2D side-scroller with procedurally-generated dungeons. When the player gets to the end and exits the dungeon, a new one is generated. The goal of the game is to go through as many dungeons as possible in a single life.
 ## Design Pillars:
 1. Random Generation
 2. Shooter
