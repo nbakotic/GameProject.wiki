@@ -6,7 +6,7 @@ A simple 2D side-scroller with procedurally-generated dungeons.
 2. Shooter
 3. Rouge-like
 ## Genre/Story/Mechanics Summary:
-The player navigates through a randomly generated dungeon. Each room has either an easy, medium or hard difficulty level, and the difficulty is color-coded so the player knows what to expect in the room. When the player gets to the end and exits the dungeon, a new one is generated. The goal of the game is to go through as many dungeons as possible in a single life.
+The player navigates through a randomly generated dungeon. Each dungeon has either an easy, medium or hard difficulty level, and the difficulty is color-coded so the player knows what to expect. When the player gets to the end and exits the dungeon, a new one is generated. The goal of the game is to go through as many dungeons as possible in a single life.
 ## Special Features: 
 * A unique weapon system
 * Different types of enemies
