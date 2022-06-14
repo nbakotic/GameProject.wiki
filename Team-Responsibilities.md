@@ -12,7 +12,7 @@ As we're just learning how to complete a project, rather than giving ourselves a
 * Level Generation (Procedural)
 ## Alan Karašin Štifter
 * Traps
+* Moving platforms
 ## Ante Kozina
 * Weapon System
-* Main Menu
-* Pause Menu
+* Menus
